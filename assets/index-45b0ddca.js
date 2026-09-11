@@ -610,7 +610,7 @@ const Languages = () => {
 const Summary = () => {
   return /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx(SectionTitle, { children: "Summary" }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "mt-4 space-y-6 text-gray-700", children: "Full-stack engineer with 20+ years of experience bridging the gap between frontend and backend. I enjoy making the complex simple - whether that means leveraging bleeding-edge tech or wrangling proprietary legacy black boxes. Code maintainability and customer experience are a top priority for me, as well as making team work as fun as possible." })
+    /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "mt-4 space-y-6 text-gray-700", children: "Full-stack engineer with 20+ years of experience bridging the gap between frontend and backend. I enjoy making the complex simple - whether that means leveraging bleeding-edge tech or wrangling proprietary legacy black boxes. Code maintainability and customer experience are a top priority. Helping my team to achieve their goals is my pleasure. AI tools are a big part of my daily routine as much as exploring new ways to improve my workflow and productivity" })
   ] });
 };
 
@@ -647,7 +647,7 @@ const WorkExperience = () => {
           title: "Senior Fullstack Developer",
           company: "Itemis AG",
           period: "11.2020 – Present",
-          intro: "At Itemis as agile-minded product-oriented team we aim to provide customer with maintainable software solution which suits customer requirements in the best possible way.\n          We also take care of the cloud infrastructure including CI/CD pipelines and monitoring. The most recent projects I took part in development of are:",
+          intro: "At Itemis as agile-minded product-oriented team we aim to provide customer with maintainable software solution which suits customer requirements in the best possible way.\n          Boosting performance with AI tools like copilot, opencode, headroom, codegraph. The recent projects I took part in development of are:",
           responsibilities: [
             "Develop train travel planning web application (Node, Vue, Nuxt, Typescript, GraphQL, AWS)",
             "Migrate Nuxt2/Vue2 application to Nuxt3/Vue3 including custom component library (Node, Typescript, Vue, Nuxt, Tailwind, AWS)",
